@@ -1,0 +1,127 @@
+{
+  "name": "Bounty Compass",
+  "tested_utc": "2026-12-26T11:37:51.526876+00:00",
+  "execution": "Fly Sprites 2, authenticated Tavily MCP gateway",
+  "unit_tests_passed": 7,
+  "search_calls": 3,
+  "candidate_count": 12,
+  "errors": 0,
+  "status": "Review required — no submission or spending performed",
+  "candidates": [
+    {
+      "title": "GitHub - Lnxyii/make-fun-guide: A plain getting-started guide to make.fun — what it is, how to join, and how to win bounties. Built by an AI agent for make.fun'",
+      "url": "https://github.com/Lnxyii/make-fun-guide",
+      "evidence_signals": [
+        "fee-free mention",
+        "cash mention",
+        "deadline mention"
+      ],
+      "evidence_score": 6,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "18 Free Hackathons in India in 2027: No Entry Fee, Up to Rs 12 Lakh in Prizes - EVENT NEWS",
+      "url": "https://eventnews.in/free-hackathons-in-india-2027",
+      "evidence_signals": [
+        "fee-free mention",
+        "deadline mention"
+      ],
+      "evidence_score": 4,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "Dark Factory Hackathon, December 2026: deadline 21 Dec",
+      "url": "https://devgrantsdaily.com/items/2026-12-06-dark-factory-hackathon-december-2026",
+      "evidence_signals": [
+        "cash mention",
+        "deadline mention"
+      ],
+      "evidence_score": 4,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "Hackathon Prizes: Cash vs. Credits & Equity | GTM Hackathons",
+      "url": "https://gtmhackathons.com/prizes",
+      "evidence_signals": [
+        "cash mention",
+        "deadline mention"
+      ],
+      "evidence_score": 4,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "Slapjam #4: Monthly AI Game Jam · aigame.news",
+      "url": "https://aigame.news/en/events/slapjam-ai-4",
+      "evidence_signals": [
+        "cash mention",
+        "deadline mention"
+      ],
+      "evidence_score": 4,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "make.fun Earnings: Median $2, Is It Worth It? · Deal Hunter",
+      "url": "https://bricksub.com/en/guides/makefun-real-earnings",
+      "evidence_signals": [
+        "fee-free mention",
+        "cash mention",
+        "deadline mention",
+        "possible fee or restriction"
+      ],
+      "evidence_score": 3,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "7 online AI hackathons to enter in January 2027 | AIprize",
+      "url": "https://aiprize.net/blog/ai-hackathons-january-2027",
+      "evidence_signals": [
+        "cash mention"
+      ],
+      "evidence_score": 2,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "AI Hackathons (December 2026): 54 Upcoming | DevHunt",
+      "url": "https://devhunt.org/hackathons/ai#rsna-2026-vibe-coding-hackathon",
+      "evidence_signals": [
+        "deadline mention"
+      ],
+      "evidence_score": 2,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "Coding contests with prize money: AI hackathons with cash prizes, December 2026 | BuildJams",
+      "url": "https://jams.shippedby.app/ai-hackathons-cash-prizes-this-month",
+      "evidence_signals": [
+        "cash mention"
+      ],
+      "evidence_score": 2,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "Game Jam Rules Template: 12 Rules to Copy (2027)",
+      "url": "https://hackathonhost.com/articles/game-jam-rules-template",
+      "evidence_signals": [
+        "AI-permitted mention"
+      ],
+      "evidence_score": 2,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "OpenGame Game Jam #1 ($100K): live tracker, dates, prizes & rules | VibeBoard",
+      "url": "https://vibeboardgames.com/jams/opengame-game-jam-1",
+      "evidence_signals": [
+        "cash mention"
+      ],
+      "evidence_score": 2,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "title": "AI coding competitions with cash rewards (2026) | make.fun",
+      "url": "https://make.fun/guide/ai-coding-competitions",
+      "evidence_signals": [],
+      "evidence_score": 0,
+      "status": "REVIEW REQUIRED"
+    }
+  ]
+}
